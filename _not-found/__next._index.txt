@@ -1,0 +1,7 @@
+1:"$Sreact.fragment"
+2:I[7903,["177","static/chunks/app/layout-3880ba3225b9cd99.js"],"AppUtilsProvider"]
+3:I[8434,["177","static/chunks/app/layout-3880ba3225b9cd99.js"],"Toaster"]
+4:I[7121,[],""]
+5:I[4581,[],""]
+:HL["/_next/static/css/942e9a5a599c77ef.css","style"]
+0:{"buildId":"VnMmG3QWwO2i2pCgXturX","rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/942e9a5a599c77ef.css","precedence":"next"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L2",null,{"children":[["$","$L3",null,{}],["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}]}]}]]}],"loading":null,"isPartial":false}

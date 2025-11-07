@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[5727,["647","static/chunks/647-af9ebb0a7f6083ce.js","618","static/chunks/app/auth/dashboard/page-230bbb0ca74c8f0c.js"],"default"]
+3:I[484,[],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"buildId":"VnMmG3QWwO2i2pCgXturX","rsc":["$","$1","c",{"children":[[["$","$L2",null,{}],["$","h1",null,{"children":"Dashboard"}],["$","footer",null,{"className":"text-center py-3 mt-5","style":{"backgroundColor":"#343a40","color":"white"},"children":["$","p",null,{"className":"mb-0","children":["© ",2025," SupaNext. All Rights Reserved."]}]}]],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"loading":null,"isPartial":false}
+5:null
